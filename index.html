@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agency CRM Dashboard</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f1f5f9;
+}
+.sidebar{
+position:fixed;
+left:0;
+top:0;
+width:220px;
+height:100%;
+background:#0f172a;
+color:white;
+padding:20px;
+}
+.sidebar h2{
+color:#60a5fa;
+}
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+.sidebar li{
+padding:12px 0;
+}
+.main{
+margin-left:240px;
+padding:20px;
+}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.card{
+background:white;
+padding:20px;
+border-radius:18px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+.pipeline{
+display:flex;
+gap:20px;
+overflow:auto;
+margin-top:20px;
+}
+.column{
+background:#e2e8f0;
+padding:15px;
+border-radius:18px;
+min-width:250px;
+}
+.lead{
+background:white;
+padding:12px;
+margin-top:10px;
+border-radius:12px;
+}
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:18px;
+overflow:hidden;
+margin-top:20px;
+}
+th,td{
+padding:14px;
+border-bottom:1px solid #e2e8f0;
+text-align:left;
+}
+.task{
+background:white;
+padding:14px;
+border-radius:14px;
+margin-top:10px;
+}
+.status{
+padding:6px 12px;
+border-radius:12px;
+display:inline-block;
+background:#dbeafe;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+<h2>Agency CRM</h2>
+<ul>
+<li>Dashboard</li>
+<li>Leads</li>
+<li>Clients</li>
+<li>Tasks</li>
+<li>Analytics</li>
+<li>Settings</li>
+</ul>
+</div>
+
+<div class="main">
+<h1>CRM / Client Management Dashboard</h1>
+
+<div class="cards">
+<div class="card">
+<h3>Total Leads</h3>
+<h2>128</h2>
+<p>+12 this week</p>
+</div>
+
+<div class="card">
+<h3>Active Clients</h3>
+<h2>36</h2>
+<p>Ongoing projects</p>
+</div>
+
+<div class="card">
+<h3>Pending Follow-ups</h3>
+<h2>14</h2>
+<p>Need attention</p>
+</div>
+
+<div class="card">
+<h3>Revenue</h3>
+<h2>₹2.4L</h2>
+<p>Monthly estimate</p>
+</div>
+</div>
+
+<h2 style="margin-top:30px;">Lead Pipeline</h2>
+
+<div class="pipeline">
+
+<div class="column">
+<h3>New Leads</h3>
+<div class="lead">
+<b>TechNova</b>
+<p>Website redesign inquiry</p>
+</div>
+<div class="lead">
+<b>GrowthX</b>
+<p>Marketing consultation</p>
+</div>
+</div>
+
+<div class="column">
+<h3>Contacted</h3>
+<div class="lead">
+<b>PixelCraft</b>
+<p>Proposal sent</p>
+</div>
+</div>
+
+<div class="column">
+<h3>Converted</h3>
+<div class="lead">
+<b>Vision Agency</b>
+<p>Project started</p>
+</div>
+</div>
+
+</div>
+
+<h2 style="margin-top:30px;">Client List</h2>
+
+<table>
+<tr>
+<th>Client</th>
+<th>Status</th>
+<th>Project</th>
+<th>Engagement</th>
+</tr>
+
+<tr>
+<td>TechNova</td>
+<td><span class="status">Active</span></td>
+<td>UI/UX Design</td>
+<td>High</td>
+</tr>
+
+<tr>
+<td>GrowthX</td>
+<td><span class="status">Follow-up</span></td>
+<td>SEO Campaign</td>
+<td>Medium</td>
+</tr>
+
+<tr>
+<td>Vision Agency</td>
+<td><span class="status">Converted</span></td>
+<td>CRM Dashboard</td>
+<td>High</td>
+</tr>
+</table>
+
+<h2 style="margin-top:30px;">Tasks & Follow-ups</h2>
+
+<div class="task">
+<b>Follow up with TechNova</b>
+<p>Schedule meeting for project discussion - Tomorrow 11 AM</p>
+</div>
+
+<div class="task">
+<b>Send proposal to GrowthX</b>
+<p>Email pricing document and onboarding details.</p>
+</div>
+
+<div class="task">
+<b>Client Review Call</b>
+<p>Weekly progress review with Vision Agency.</p>
+</div>
+
+</div>
+
+</body>
+</html>
